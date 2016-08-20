@@ -14,3 +14,6 @@ To install NimdaTS3 you have make sure you have these prerequisites available.
 2. Edit both Teamspeak.php and Database.php config files in the `config` directory with the correct settings.
 
 3. Once you have done so you can run the bot by running the command `php start.php`
+
+## Errors and Debugging
+
