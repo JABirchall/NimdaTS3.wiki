@@ -17,5 +17,5 @@ To install NimdaTS3 you have make sure you have these prerequisites available.
 
 ## Errors and Debugging
 
-Error: `Error 10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.`
-Solution: Make sure your server IP and Port are correct, if they are make sure your server is running and their are no firewall rules blocking any connections.
+* Error: `Error 10060: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.`
+* Solution: Make sure your server IP and Port are correct, if they are make sure your server is running and their are no firewall rules blocking any connections.
