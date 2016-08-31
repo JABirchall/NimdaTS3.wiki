@@ -11,9 +11,11 @@ To install NimdaTS3 you have to make sure you have these prerequisites available
 1. Download the latest release of NimdaTS3 from our release page here: https://github.com/JABirchall/NimdaTS3/releases
  extract the full contents of the archive to where you want NimdaTS3 to run.
 
-2. Edit both Teamspeak.php and Database.php config files in the `config` directory with the correct settings.
+2. First run the command to setup the autoloader ```php composer.phar dump-autoload```
 
-3. Once you have done so you can run the bot by running the command `php start.php`
+3. Edit both Teamspeak.php and Database.php config files in the `config` directory with the correct settings.
+
+4. Once you have done so you can run the bot by running the command `php start.php`
 
 ## Errors and Debugging
 
